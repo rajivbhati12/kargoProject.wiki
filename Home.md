@@ -13,12 +13,12 @@ _Run:_  <br>
 This Project can be executed via two modes <br>
 
 a. Using Ide like Intelij <br>
-1. Download complete code to identified workspace base that will include dependent Jar(s) and driver for execution <br>
+1. Pull complete repository to identified workspace base <br>
 2. If using Initelij set the TestRunner parameter [Program Argument] to `$MODULE_DIR$/src/resources `and Working Directory to `$MODULE_DIR$ ` <br>
 3. Select TestRunner and execute  <br>
 
 b. Through Terminal <br>
-1. Extract content for Terminal.zip in to <workspace directory> <br>
+1. Download [KargoProject.jar](https://github.com/rajivbhati12/kargoProject/blob/master/out/artifacts/KargoProject_jar/KargoProject.jar), [chromedriver](https://github.com/rajivbhati12/kargoProject/blob/master/out/production/KargoProject/resources/chromedriver), [hamcrest-core-1.3.jar](https://github.com/rajivbhati12/kargoProject/blob/master/out/production/KargoProject/resources/hamcrest-core-1.3.jar), [junit-4.12.jar](https://github.com/rajivbhati12/kargoProject/blob/master/out/production/KargoProject/resources/junit-4.12.jar), [sample.txt](https://github.com/rajivbhati12/kargoProject/blob/master/out/production/KargoProject/resources/sample.txt) and [selenium-server-standalone-3.0.1.jar](https://github.com/rajivbhati12/kargoProject/blob/master/out/production/KargoProject/resources/selenium-server-standalone-3.0.1.jar) to `<workspace directory> `<br>
 2. Execute below command: <br>
 `java -cp <Working Directory>/KargoProject.jar:<Working Directory>/junit-4.12.jar:<Working Directory>/hamcrest-core-1.3.jar:<Working Directory>/selenium-server-standalone-3.0.1.jar junit.textui.TestRunner com.test.testCases.WhenAUserSearchesOnGoogle ` <br>
 
