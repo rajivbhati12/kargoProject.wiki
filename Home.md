@@ -18,9 +18,10 @@ a. Using Ide like Intelij <br>
 3. Select TestRunner and execute  <br>
 
 b. Through Terminal <br>
-1. Download [KargoProject.jar](https://github.com/rajivbhati12/kargoProject/blob/master/out/artifacts/KargoProject_jar/KargoProject.jar), [chromedriver](https://github.com/rajivbhati12/kargoProject/blob/master/out/production/KargoProject/resources/chromedriver), [hamcrest-core-1.3.jar](https://github.com/rajivbhati12/kargoProject/blob/master/out/production/KargoProject/resources/hamcrest-core-1.3.jar), [junit-4.12.jar](https://github.com/rajivbhati12/kargoProject/blob/master/out/production/KargoProject/resources/junit-4.12.jar), [sample.txt](https://github.com/rajivbhati12/kargoProject/blob/master/out/production/KargoProject/resources/sample.txt) and [selenium-server-standalone-3.0.1.jar](https://github.com/rajivbhati12/kargoProject/blob/master/out/production/KargoProject/resources/selenium-server-standalone-3.0.1.jar) to `<workspace directory> `<br>
-2. Update and Execute below command: <br>
-`java -cp <Working Directory>/KargoProject.jar:<Working Directory>/junit-4.12.jar:<Working Directory>/hamcrest-core-1.3.jar:<Working Directory>/selenium-server-standalone-3.0.1.jar junit.textui.TestRunner com.test.testCases.WhenAUserSearchesOnGoogle ` <br>
+1. Download [KargoProject.jar](https://github.com/rajivbhati12/kargoProject/blob/master/out/artifacts/KargoProject_jar/KargoProject.jar), [chromedriver](https://github.com/rajivbhati12/kargoProject/blob/master/out/production/KargoProject/resources/chromedriver), [hamcrest-core-1.3.jar](https://github.com/rajivbhati12/kargoProject/blob/master/out/production/KargoProject/resources/hamcrest-core-1.3.jar), [junit-4.12.jar](https://github.com/rajivbhati12/kargoProject/blob/master/out/production/KargoProject/resources/junit-4.12.jar), [sample.txt](https://github.com/rajivbhati12/kargoProject/blob/master/out/production/KargoProject/resources/sample.txt) and [selenium-server-standalone-3.0.1.jar](https://github.com/rajivbhati12/kargoProject/blob/master/out/production/KargoProject/resources/selenium-server-standalone-3.0.1.jar) to `<Workspace Directory> `<br>
+2. Navigate to `<Workspace Directory> `
+3. Update and Execute below command: <br>
+`java -cp <Workspace Directory>/KargoProject.jar:<Workspace Directory>/junit-4.12.jar:<Workspace Directory>/hamcrest-core-1.3.jar:<Workspace Directory>/selenium-server-standalone-3.0.1.jar junit.textui.TestRunner com.test.testCases.WhenAUserSearchesOnGoogle ` <br>
 
 _Result:_ <br>
 A simple one liner result will be generated describing how many test pass [expect 2], and if fail what was the cause
