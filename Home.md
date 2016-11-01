@@ -4,7 +4,7 @@ _Design and configuration:_ <br>
 a. Platform: Mac OSX <br>
 b. Stack: chrome, JDK 1.8, Selenium 3.0.1 <br>
 c. Script is designed using  Junit, Page Object Pattern and based on Data Driven Test concept<br>
-d. Required drivers are saved in its support directory, please make sure dependencies are correctly pointed <br>
+d. Required drivers are saved in its resources directory, please make sure dependencies are correctly pointed <br>
 e. Sample.txt file is provided to pass keyword to script <br>
 f. Its a prototype to show basic implementation of Junit & Page Object Pattern framework <br>
 g. Test Script follows the step provided in form of 2 Tests along with validations  <br>
