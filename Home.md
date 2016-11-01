@@ -13,8 +13,8 @@ _Run:_  <br>
 This Project can be executed via two modes <br>
 
 a. Using Ide like Intelij <br>
-1. Pull complete repository to identified workspace base <br>
-2. If using Initelij set the TestRunner parameter [Program Argument] to `$MODULE_DIR$/src/resources `and Working Directory to `$MODULE_DIR$ ` <br>
+1. Pull complete repository to identified workspace <br>
+2. Set the TestRunner parameter [Program Argument] to `$MODULE_DIR$/src/resources `and Working Directory to `$MODULE_DIR$ ` <br>
 3. Select TestRunner and execute  <br>
 
 b. Through Terminal <br>
